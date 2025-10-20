@@ -1,0 +1,5 @@
+@import "tailwindcss";
+@plugin "daisyui"; /* Hide that specific auto-inserted icon (safe, targeted)
+svg.lucide.lucide-panel-left {
+  display: none !important;
+} */
